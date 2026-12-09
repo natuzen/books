@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import libros from '../../data/libros-curados.json';
+
+const librosNavidad = libros.filter((libro) => libro.navidad === true);
+---
+
+<BaseLayout
+  title="Libros de Navidad"
+  description="Descubre novelas navideñas y lecturas para disfrutar durante las fiestas."
+>
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <h1 class="font-playfair text-3xl font-bold text-epoca-marron mb-2">Navidad</h1>
+    <p class="text-epoca-marron-medio mb-8">Una selección de historias para acompañarte en estas fiestas.</p>
+
+    {librosNavidad.length > 0 ? (
+      <>
+        <p class="text-sm text-epoca-marron-medio mb-4">
+          {librosNavidad.length} libro{librosNavidad.length !== 1 ? 's' : ''}
+        </p>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+          {librosNavidad.map((libro) => (
+            <article class="bg-white border border-epoca-violeta-claro rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow">
+              <a href={`/libro/${libro.slug}`} class="block">
+                <div class="aspect-[2/3] bg-epoca-crema rounded-lg mb-2 overflow-hidden">
+                  {libro.portada ? (
+                    <img
+                      src={libro.portada}
+                      alt={`Portada de ${libro.titulo}`}
+                      class="w-full h-full object-cover"
+                      loading="lazy"
+                      decoding="async"
+                      width="150"
+                      height="225"
+                      data-isbn={libro.isbn}
+                      data-titulo={libro.titulo}
+                      data-autor={libro.autor}
+                      onerror="this.onerror=null;window.__coverFallback&&window.__coverFallback(this)"
+                    />
+                  ) : (
+                    <div class="w-full h-full flex items-center justify-center text-3xl" aria-hidden="true">📚</div>
+                  )}
+                </div>
+                <h2 class="font-semibold text-sm text-epoca-marron line-clamp-2">{libro.titulo}</h2>
+                <p class="text-xs text-epoca-marron-medio mt-1">{libro.autor}</p>
+                <p class="text-xs text-epoca-rosa mt-1" aria-label={`Intensidad romántica: ${libro.intensidad} de 5`}>
+                  {'♥'.repeat(libro.intensidad)}{'♡'.repeat(5 - libro.intensidad)}
+                </p>
+              </a>
+            </article>
+          ))}
+        </div>
+      </>
+    ) : (
+      <div class="text-center py-12 rounded-xl border border-epoca-violeta-claro bg-white">
+        <p class="text-4xl mb-3" aria-hidden="true">🎄</p>
+        <p class="font-playfair text-xl font-semibold text-epoca-marron">Pronto habrá lecturas navideñas</p>
+        <p class="text-epoca-marron-medio mt-2">Los libros que tengan <code>"navidad": true</code> en el catálogo aparecerán aquí.</p>
+      </div>
+    )}
+  </div>
+</BaseLayout>
+
+<script>
+  import { handleCoverError } from '../utils/cover-fallback-client';
+
+  document.querySelectorAll<HTMLImageElement>('[data-isbn]').forEach((img) => {
+    img.addEventListener('error', (event) => {
+      handleCoverError(event, img.dataset.isbn, img.dataset.titulo, img.dataset.autor);
+    }, { once: true });
+  });
+</script>
