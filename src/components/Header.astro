@@ -3,6 +3,7 @@ const exploreItems = [
   { href: '/recomiendame', label: 'Recomiéndame' },
   { href: '/quiz', label: 'Quiz' },
   { href: '/tendencias', label: 'Adaptaciones' },
+  { href: '/navidad', label: 'Navidad' },
 ];
 ---
 
@@ -12,9 +13,8 @@ const exploreItems = [
       <a href="/" class="flex items-center gap-2">
         <img src="/logo-pluma.svg" alt="Queridos Lectores" class="h-10 w-auto" width="500" height="260" decoding="async" />
       </a>
-      
-      <!-- Desktop nav -->
-      <nav class="hidden lg:flex items-center gap-1">
+
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Navegación principal">
         <a href="/" class="px-3 py-1.5 text-sm font-medium text-epoca-marron-medio hover:text-epoca-marron hover:bg-epoca-crema rounded-lg transition-colors font-inter">Inicio</a>
         <a href="/buscar" class="px-3 py-1.5 text-sm font-medium text-epoca-marron-medio hover:text-epoca-marron hover:bg-epoca-crema rounded-lg transition-colors font-inter">Buscar</a>
         <a href="/listas" class="px-3 py-1.5 text-sm font-medium text-epoca-marron-medio hover:text-epoca-marron hover:bg-epoca-crema rounded-lg transition-colors font-inter">Catálogos</a>
@@ -26,8 +26,7 @@ const exploreItems = [
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6" />
             </svg>
           </summary>
-          <!-- The padding bridges the gap between the trigger and menu, preventing hover from being lost. -->
-          <div class="absolute right-0 top-full w-48 pt-2 nav-menu">
+          <div class="absolute right-0 top-full w-48 pt-2 nav-menu hidden">
             <div class="rounded-lg border border-epoca-violeta-claro bg-white p-1.5 shadow-lg">
               {exploreItems.map(item => (
                 <a href={item.href} class="block px-3 py-2 text-sm font-medium text-epoca-marron-medio hover:text-epoca-marron hover:bg-epoca-crema rounded-lg transition-colors font-inter">
@@ -39,17 +38,15 @@ const exploreItems = [
         </details>
       </nav>
 
-      <!-- Mobile hamburger -->
       <button id="menu-toggle" class="lg:hidden p-2 rounded-lg hover:bg-epoca-crema" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
     </div>
-    
-    <!-- Mobile menu -->
+
     <div id="mobile-menu" class="hidden lg:hidden mt-3 pb-3 border-t border-epoca-violeta-claro pt-3">
-      <nav class="flex flex-col gap-1">
+      <nav class="flex flex-col gap-1" aria-label="Navegación móvil">
         <a href="/" class="px-3 py-2 text-sm font-medium text-epoca-marron-medio hover:text-epoca-marron hover:bg-epoca-crema rounded-lg transition-colors">Inicio</a>
         <a href="/buscar" class="px-3 py-2 text-sm font-medium text-epoca-marron-medio hover:text-epoca-marron hover:bg-epoca-crema rounded-lg transition-colors">Buscar</a>
         <a href="/listas" class="px-3 py-2 text-sm font-medium text-epoca-marron-medio hover:text-epoca-marron hover:bg-epoca-crema rounded-lg transition-colors">Catálogos</a>
@@ -102,7 +99,7 @@ const exploreItems = [
 
     exploreDetails.addEventListener('focusout', (event) => {
       const next = event.relatedTarget;
-      if (!exploreDetails.contains(next)) {
+      if (!(next instanceof Node) || !exploreDetails.contains(next)) {
         exploreDetails.removeAttribute('open');
         exploreMenu.classList.add('hidden');
       }
