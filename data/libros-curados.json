@@ -2759,5 +2759,36 @@
   ],
   "datos_curiosos_autor": "Gran parte de la magia y nostalgia de sus escenarios —como los pueblos de lago, muelles y bosques de Ontario en sus libros (Barry's Bay)— están inspirados directamente en la zona donde ella creció y pasó sus veranos en Canadá.",
   "contexto_historico": "La autora escribió este libro consolidada como una de las referentes más importantes del romance contemporáneo en plataformas como Instagram y TikTok (#BookTok), donde la nostalgia veraniega y las segundas oportunidades (second chance romance) tienen un arrastre masivo."
+},
+{
+  "id": 90,
+  "titulo": "Atrapada en las vacaciones",
+  "autor": "Christina Lauren",
+  "anio": 2025,
+  "slug": "Atrapada en las vacaciones",
+  "navidad": true,
+  "sinopsis": "Maelyn Jones no está pasando por su mejor momento cuando llegan las fiestas, y sus vacaciones ideales junto a las personas que más quiere se vuelven un caos tras un monumental error amoroso. Después de pedirle al universo que le muestre qué la haría feliz, la protagonista queda atrapada en un bucle temporal al estilo de El día de la marmota que reinicia sus días festivos una y otra vez. Para romper el ciclo, tendrá que animarse a mirar con otros ojos a quienes siempre estuvieron cerca —incluido Andrew, el amigo de la infancia por el que lleva años suspirando en secreto— y decidir qué está dispuesta a arriesgar por amor.",
+  "tropos": [
+    "friends-to-lovers",
+    "time-loop",
+    "found-family",
+    "forced-proximity"
+  ],
+  "intensidad": 2,
+  "categoria": "Romance contemporaneo",
+  "isbn": "9786313003013",
+  "paginas": 352,
+  "editorial": "Ediciones B",
+  "portada": "https://imagenes.queridoslectores.com/Un_verano_dorado.jpg",
+  "citas_celebres": [
+    "al vez deberíamos hacer las cosas porque las amamos, no porque siempre las hayamos hecho así.",
+    "La única persona cuyas expectativas tenés que cumplir sos vos misma.",
+    "¿Podés mostrarme qué me hará feliz?"
+  ],
+  "libros_similares": [
+    "N/A"
+  ],
+  "datos_curiosos_autor": "Christina Lauren no es una sola escritora, sino el seudónimo conjunto de Christina Hobbs y Lauren Billings, dos mejores amigas y coautoras que escriben juntas desde 2009.",
+  "contexto_historico": "Atrapada en las vacaciones (In a Holidaze) de Christina Lauren se escribió antes de 2020 y se publicó en octubre de ese año, cuando el mundo atravesaba otro escenario y las celebraciones compartidas parecían más lejanas que nunca. Hoy, su adaptación cinematográfica ya se puede ver en Netflix"
 }
 ]
