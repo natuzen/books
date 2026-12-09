@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import libros from '../../data/libros-curados.json';
+
+const librosNavidad = libros.filter((libro) => libro.navidad === true);
+---
+
+<BaseLayout
+  title="Libros de Navidad"
+  description="Lecturas navideñas seleccionadas"
+>
+  <main class="max-w-5xl mx-auto px-4 py-8">
+    <h1 class="font-playfair text-3xl font-bold text-epoca-marron mb-8">
+      Navidad
+    </h1>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+      {librosNavidad.map((libro) => (
+        <a
+          href={`/libro/${libro.slug}`}
+          class="card-epoca group"
+        >
+          <img
+            src={libro.portada}
+            alt={`Portada de ${libro.titulo}`}
+            class="aspect-[2/3] w-full object-cover rounded-lg mb-3"
+          />
+          <h2 class="font-semibold text-epoca-marron group-hover:text-epoca-rosa">
+            {libro.titulo}
+          </h2>
+          <p class="text-sm text-epoca-marron-medio">
+            {libro.autor}
+          </p>
+        </a>
+      ))}
+    </div>
+  </main>
+</BaseLayout>
