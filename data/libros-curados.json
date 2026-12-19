@@ -2789,5 +2789,35 @@
   ],
   "datos_curiosos_autor": "Christina Lauren no es una sola escritora, sino el seudónimo conjunto de Christina Hobbs y Lauren Billings, dos mejores amigas y coautoras que escriben juntas desde 2009.",
   "contexto_historico": "Atrapada en las vacaciones (In a Holidaze) de Christina Lauren se escribió antes de 2020 y se publicó en octubre de ese año, cuando el mundo atravesaba otro escenario y las celebraciones compartidas parecían más lejanas que nunca. Hoy, su adaptación cinematográfica ya se puede ver en Netflix"
+},
+{
+  "id": 91,
+  "titulo": "Un amor de diciembre",
+  "autor": "Lauren Asher",
+  "anio": 2025,
+  "slug": "Un amor de diciembre",
+  "navidad": true,
+  "sinopsis": "Catalina Martínez viaja a Lake Wisteria con una misión simple en apariencia: cumplir su rol como dama de honor en la boda de su hermana, sonreír para las fotos y sostener la armonía familiar sin que le pese el detalle de que el novio es su exnovio. El verdadero problema tiene nombre propio: Luke Darling, el padrino y mejor amigo del ex, un hombre carismático y decidido que parece empeñado en derribar cada muralla que Catalina levantó para protegerse. Aunque ella intenta tratarlo con distancia —convencida de que su estadía termina en enero y de que mezclar afectos solo trae complicaciones—, la convivencia alrededor de los preparativos deja al descubierto una tensión que va más allá de la cortesía. Del otro lado, Luke lleva demasiado tiempo evitando a la ex de su amigo como para fingir indiferencia cuando por fin la tiene cerca; lejos de retroceder ante un calendario ajustado o ante la etiqueta de «chica de hielo» que el pueblo le cuelga a Catalina, está dispuesto a jugársela por un vínculo que no quiere dejar ir.",
+  "tropos": [
+    "Grumpy-x-Sunshine",
+    "Advent-Countdown",
+    "forced-proximity"
+  ],
+  "intensidad": 2,
+  "categoria": "Romance contemporaneo",
+  "isbn": "9788427054486",
+  "paginas": 384,
+  "editorial": "Ediciones Martínez Roca",
+  "portada": "https://imagenes.queridoslectores.com/Un_amor_de_diciembre.jpg",
+  "citas_celebres": [
+    "La mayoría en el pueblo llama a Catalina una reina de hielo, pero todo el mundo tiene un punto de fusión.",
+    "No hay ningún lugar donde prefiera estar antes que aquí contigo.",
+	"No soy del tipo que oculta sus sentimientos detrás de señales confusas y un juego de persecución. Si me gusta una mujer, dejo bien claro dónde estoy parado, y con Catalina soy tan sutil como un cartel de neón titilando a medianoche."
+  ],
+  "libros_similares": [
+    "Atrapada en las vacaciones"
+  ],
+  "datos_curiosos_autor": "Construyó buena parte de su comunidad compartiendo procesos de escritura, epílogos extra y ritmo ágil en redes como TikTok.",
+  "contexto_historico": "Se inscribe en la ola editorial de mediados de la década de 2020, en la que autoras consolidadas del romance indie expandieron su universo con novellas festivas paralelas a sus sagas principales (como Lakefront Billionaires). En el circuito hispanohablante, su llegada en 2025 coincidió con el apogeo de las ediciones de adviento pensadas para regalar y leer en diciembre."
 }
 ]
