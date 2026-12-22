@@ -2832,7 +2832,7 @@
   "sinopsis": "Kira North detesta la Navidad con la convicción de quien prefiere mantener las distancias antes que exponerse a decepciones, por lo que heredar o adquirir una granja de árboles navideños en un pueblo tan ostentosamente encantador como Dream Harbor le resulta casi una ironía cruel. Acostumbrada a una coraza práctica y a no pedir ayuda, su llegada al negocio coincide con un momento crítico: los números aprietan, el ritmo de la temporada exige más de lo que ella está dispuesta a ceder y cada rincón del pueblo parece conspirar para recordarle el espíritu festivo que intenta evitar. En paralelo, Bennett Ellis aterriza de vacaciones desde California buscando un respiro real de su rutina y, sobre todo, un freno a su impulso casi automático de resolverlo todo y arreglar la vida de los demás. Lo que iba a ser una pausa breve se transforma en un desvío forzoso cuando el temporal y los imprevistos de la granja lo dejan atrapado en el terreno de Kira. Entre tareas compartidas, discusiones que esconden más curiosidad que hostilidad y un misterio latente que ronda la propiedad, la terquedad de ella y la calidez resolutiva de él empiezan a resquebrajarse, abriendo paso a un vínculo tan improbable como difícil de esquivar.",
   "tropos": [
     "grumpy-x-gunshine",
-    "gmall-town-romance",
+    "small-town-romance",
     "forced-proximity"
   ],
   "intensidad": 3,
@@ -2852,5 +2852,35 @@
   ],
   "datos_curiosos_autor": "Laurie Gilmore es un seudónimo de la autora Melissa McTernan, vinculada al universo de romances de pueblo pequeño con guiños a Gilmore Girls",
   "contexto_historico": "Nace en la ola editorial de mediados de la década de 2020 impulsada por BookTok, donde los romances estacionales de ritmo rápido y estética cozy ganaron tracción masiva en formato digital y en ediciones especiales. Su llegada a librerías en español en noviembre de 2025 consolidó esa tendencia de consumo navideño de sagas virales."
+},
+{
+  "id": 93,
+  "titulo": "Secret santa",
+  "autor": "Sophie Jomain",
+  "anio": 2025,
+  "slug": "Secret santa",
+  "navidad": true,
+  "sinopsis": "Planteada como una novela de adviento pensada para leer a razón de un capítulo por día en la cuenta regresiva hacia Navidad, Secret Santa sigue a una protagonista que proviene de un entorno acomodado donde, al menos en los papeles, no falta nada: tiene libertad, dinero y posibilidad de viajar. Sin embargo, esa comodidad externa convive con una sensación persistente de vacío y desconexión que la lleva a decidir dar un giro radical y dejar atrás su rutina habitual. Con la esperanza de encontrar algo que le devuelva sentido, se suma a una iniciativa de voluntariado en vísperas de las fiestas, un movimiento que altera por completo su calendario emocional en cuestión de días. En ese recorrido festivo irrumpe Romeo, una presencia inesperada cuya mirada y cercanía desarman sus certezas y abren el dilema central de la historia: hasta qué punto podrá sostener el vínculo si decide contarle la verdad sobre quién es realmente.",
+  "tropos": [
+    "advent-countdown",
+    "holiday-romance",
+    "secret-identity"
+  ],
+  "intensidad": 1,
+  "categoria": "Romance contemporaneo",
+  "isbn": "9788419621764",
+  "paginas": 388,
+  "editorial": "TBR",
+  "portada": "https://imagenes.queridoslectores.com/Secret_santa.jpg",
+  "citas_celebres": [
+    "N/A"
+  ],
+  "libros_similares": [
+    "Atrapada en las vacaciones",
+	"Un amor de diciembre",
+	"La granja de árboles de Navidad"
+  ],
+  "datos_curiosos_autor": "Tras años de ser gran lectora de romance, debutó en ese terreno en 2014 con Cherche jeune femme avisée y acumuló una bibliografía extensa (más de una veintena de novelas hacia principios de la década de 2020).",
+  "contexto_historico": "Se inscribe en la consolidación editorial de mediados de la década de 2020 —muy empujada por BookTok y el mercado de temporada— donde el formato de novela de adviento (capítulo a capítulo hasta Navidad) se volvió un producto recurrente para el consumo digital y en librerías. En el caso de Secret Santa, su lanzamiento en 2025 dialoga directamente con el éxito previo de la propia autora en el nicho (como A Heart for Christmas) y con su circulación internacional en distintos idiomas."
 }
 ]
