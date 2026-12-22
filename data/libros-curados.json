@@ -2882,5 +2882,36 @@
   ],
   "datos_curiosos_autor": "Tras años de ser gran lectora de romance, debutó en ese terreno en 2014 con Cherche jeune femme avisée y acumuló una bibliografía extensa (más de una veintena de novelas hacia principios de la década de 2020).",
   "contexto_historico": "Se inscribe en la consolidación editorial de mediados de la década de 2020 —muy empujada por BookTok y el mercado de temporada— donde el formato de novela de adviento (capítulo a capítulo hasta Navidad) se volvió un producto recurrente para el consumo digital y en librerías. En el caso de Secret Santa, su lanzamiento en 2025 dialoga directamente con el éxito previo de la propia autora en el nicho (como A Heart for Christmas) y con su circulación internacional en distintos idiomas."
+},
+{
+  "id": 94,
+  "titulo": "Amor croissants y un cadaver",
+  "autor": "Sophie Jomain",
+  "anio": 2026,
+  "slug": "Amor croissants y un cadaver",
+  "navidad": true,
+  "sinopsis": "Suzanne llega a París decidida a formarse como pastelera profesional y logra entrar en la cocina de Amanda Tuile, una figura célebre de la repostería. Lo que debía ser el inicio de su carrera se quiebra cuando Amanda aparece asesinada y Suzanne queda como la última persona en haberla visto con vida. Para limpiar su nombre y rescatar el ingrediente secreto del tronco navideño, investiga el crimen junto a sus compañeros Sofiane, Leo y Josépha. En el tramo final, descifra la pista que dejó Amanda, halla un diario revelador, desenmascara a los responsables, salva la receta festiva y da paso a un romance con Sofiane.",
+  "tropos": [
+    "advent-countdown",
+    "found-family",
+    "cozy-mystery"
+  ],
+  "intensidad": 1,
+  "categoria": "Romance contemporaneo",
+  "isbn": "9786313007660",
+  "paginas": 388,
+  "editorial": "VR Editoras",
+  "portada": "https://imagenes.queridoslectores.com/Amor_croissants_y_un_cadaver.jpg",
+  "citas_celebres": [
+    "N/A"
+  ],
+  "libros_similares": [
+    "Atrapada en las vacaciones",
+	"Un amor de diciembre",
+	"La granja de árboles de Navidad",
+	"Secret santa"
+  ],
+  "datos_curiosos_autor": "Anouk Filippini escribe literatura infantil y juvenil y también trabaja en guion para televisión, con predilección por adaptar y reescribir relatos para lectores jóvenes. En el circuito internacional también figura vinculada a títulos de temporada como It's Christmas Crime! / Christmas in Paris.",
+  "contexto_historico": "Responde a la ola editorial de mediados de la década de 2020 marcada por BookTok y los formatos de adviento, donde las editoriales cruzan romance, gastronomía y misterio corto para captar lecturas de fin de año."
 }
 ]
