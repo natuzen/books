@@ -41,7 +41,8 @@ const peppers = '🌶️'.repeat(intensidad) + '○'.repeat(5 - intensidad);
     </div>
     <h3 class="font-playfair text-base font-semibold text-epoca-marron group-hover:text-epoca-rosa transition-colors line-clamp-2">{titulo}</h3>
     <p class="text-sm text-epoca-marron-medio mt-1">{autor} · {anio}</p>
-    <p class="text-xs text-epoca-rosa mt-1 tracking-wider">{hearts}</p>
+    --<p class="text-xs text-epoca-rosa mt-1 tracking-wider">{hearts}</p>
+    <p class="text-xs text-epoca-rosa mt-1 tracking-wider" title={`Intensidad: ${intensidad}/5`} aria-label={`Intensidad: ${intensidad} de 5`}>{peppers}</p>
     {tropos.length > 0 && (
       <div class="flex flex-wrap gap-1 mt-2">
         {tropos.slice(0, 2).map(tropo => (
