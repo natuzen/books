@@ -12,7 +12,8 @@ interface Props {
 }
 
 const { titulo, autor, anio, slug, tropos = [], intensidad = 3, portada, categoria, isbn } = Astro.props;
-const hearts = '♥'.repeat(intensidad) + '♡'.repeat(5 - intensidad);
+--const hearts = '♥'.repeat(intensidad) + '♡'.repeat(5 - intensidad);
+const peppers = '🌶️'.repeat(intensidad) + '○'.repeat(5 - intensidad);
 ---
 
 <article class="card-epoca group">
